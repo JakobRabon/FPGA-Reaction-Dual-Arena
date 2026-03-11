@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2018.1 (64-bit)
+# SW Build 2188600 on Wed Apr  4 18:40:38 MDT 2018
+# IP Build 2185939 on Wed Apr  4 20:55:05 MDT 2018
+# Start of session at: Thu Apr 24 10:47:15 2025
+# Process ID: 11928
+# Current directory: E:/ELEC4200/Final2/FinalProject/FinalProject.runs/synth_1
+# Command line: vivado.exe -log FinalLab.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source FinalLab.tcl
+# Log file: E:/ELEC4200/Final2/FinalProject/FinalProject.runs/synth_1/FinalLab.vds
+# Journal file: E:/ELEC4200/Final2/FinalProject/FinalProject.runs/synth_1\vivado.jou
+#-----------------------------------------------------------
+source FinalLab.tcl -notrace

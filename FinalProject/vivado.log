@@ -1,0 +1,41 @@
+#-----------------------------------------------------------
+# Vivado v2018.1 (64-bit)
+# SW Build 2188600 on Wed Apr  4 18:40:38 MDT 2018
+# IP Build 2185939 on Wed Apr  4 20:55:05 MDT 2018
+# Start of session at: Fri May  2 10:45:57 2025
+# Process ID: 15324
+# Current directory: E:/ELEC4200/Final2/FinalProject
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent19956 E:\ELEC4200\Final2\FinalProject\FinalProject.xpr
+# Log file: E:/ELEC4200/Final2/FinalProject/vivado.log
+# Journal file: E:/ELEC4200/Final2/FinalProject\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project E:/ELEC4200/Final2/FinalProject/FinalProject.xpr
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2018.1/data/ip'.
+open_project: Time (s): cpu = 00:00:17 ; elapsed = 00:00:14 . Memory (MB): peak = 917.168 ; gain = 155.715
+update_compile_order -fileset sources_1
+create_project Roulette E:/ELEC4200/CollierFinal/Roulette -part xc7a100tcsg324-1
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2018.1/data/ip'.
+create_project: Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 998.766 ; gain = 27.586
+file mkdir E:/ELEC4200/CollierFinal/Roulette/Roulette.srcs/sources_1/new
+close [ open E:/ELEC4200/CollierFinal/Roulette/Roulette.srcs/sources_1/new/game_controller.v w ]
+add_files E:/ELEC4200/CollierFinal/Roulette/Roulette.srcs/sources_1/new/game_controller.v
+close [ open E:/ELEC4200/CollierFinal/Roulette/Roulette.srcs/sources_1/new/seven_segment_controller.v w ]
+add_files E:/ELEC4200/CollierFinal/Roulette/Roulette.srcs/sources_1/new/seven_segment_controller.v
+close [ open E:/ELEC4200/CollierFinal/Roulette/Roulette.srcs/sources_1/new/roulette_top.v w ]
+add_files E:/ELEC4200/CollierFinal/Roulette/Roulette.srcs/sources_1/new/roulette_top.v
+close [ open E:/ELEC4200/CollierFinal/Roulette/Roulette.srcs/sources_1/new/prng.v w ]
+add_files E:/ELEC4200/CollierFinal/Roulette/Roulette.srcs/sources_1/new/prng.v
+file mkdir E:/ELEC4200/CollierFinal/Roulette/Roulette.srcs/constrs_1/new
+close [ open {E:/ELEC4200/CollierFinal/Roulette/Roulette.srcs/constrs_1/new/Final Constraints.xdc} w ]
+add_files -fileset constrs_1 {{E:/ELEC4200/CollierFinal/Roulette/Roulette.srcs/constrs_1/new/Final Constraints.xdc}}
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+close_project
+exit

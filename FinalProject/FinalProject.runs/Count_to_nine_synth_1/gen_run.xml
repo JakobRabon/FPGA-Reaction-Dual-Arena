@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenRun Id="Count_to_nine_synth_1" LaunchPart="xc7a100tcsg324-1" LaunchTime="1745335550">
+  <File Type="PA-TCL" Name="Count_to_nine.tcl"/>
+  <File Type="REPORTS-TCL" Name="Count_to_nine_reports.tcl"/>
+  <File Type="RDS-RDS" Name="Count_to_nine.vds"/>
+  <File Type="RDS-UTIL" Name="Count_to_nine_utilization_synth.rpt"/>
+  <File Type="RDS-UTIL-PB" Name="Count_to_nine_utilization_synth.pb"/>
+  <File Type="RDS-DCP" Name="Count_to_nine.dcp"/>
+  <FileSet Name="sources" Type="BlockSrcs" RelSrcDir="$PSRCDIR/Count_to_nine">
+    <File Path="$PSRCDIR/sources_1/ip/Count_to_nine/Count_to_nine.xci">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="TopModule" Val="Count_to_nine"/>
+      <Option Name="UseBlackboxStub" Val="1"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="constrs_in" Type="BlockSrcs" RelSrcDir="$PSRCDIR/Count_to_nine">
+    <File Path="$PSRCDIR/sources_1/ip/Count_to_nine/Count_to_nine.xci">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="TopModule" Val="Count_to_nine"/>
+      <Option Name="UseBlackboxStub" Val="1"/>
+    </Config>
+  </FileSet>
+  <Strategy Version="1" Minor="2">
+    <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2018"/>
+    <Step Id="synth_design"/>
+  </Strategy>
+</GenRun>

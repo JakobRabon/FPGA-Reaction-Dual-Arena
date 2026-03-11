@@ -1,0 +1,482 @@
+#-----------------------------------------------------------
+# Vivado v2018.1 (64-bit)
+# SW Build 2188600 on Wed Apr  4 18:40:38 MDT 2018
+# IP Build 2185939 on Wed Apr  4 20:55:05 MDT 2018
+# Start of session at: Thu Apr 24 10:47:15 2025
+# Process ID: 11928
+# Current directory: E:/ELEC4200/Final2/FinalProject/FinalProject.runs/synth_1
+# Command line: vivado.exe -log FinalLab.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source FinalLab.tcl
+# Log file: E:/ELEC4200/Final2/FinalProject/FinalProject.runs/synth_1/FinalLab.vds
+# Journal file: E:/ELEC4200/Final2/FinalProject/FinalProject.runs/synth_1\vivado.jou
+#-----------------------------------------------------------
+source FinalLab.tcl -notrace
+Command: synth_design -top FinalLab -part xc7a100tcsg324-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: Launching helper process for spawning children vivado processes
+INFO: Helper process launched with PID 12644 
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 444.680 ; gain = 99.648
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'FinalLab' [E:/ELEC4200/Final2/FinalProject/FinalProject.srcs/sources_1/new/FinalLab.v:23]
+INFO: [Synth 8-5534] Detected attribute (* KEEP = "TRUE" *) [E:/ELEC4200/Final2/FinalProject/FinalProject.srcs/sources_1/new/FinalLab.v:46]
+INFO: [Synth 8-5534] Detected attribute (* KEEP = "TRUE" *) [E:/ELEC4200/Final2/FinalProject/FinalProject.srcs/sources_1/new/FinalLab.v:47]
+INFO: [Synth 8-6157] synthesizing module 'ClkDivider' [E:/ELEC4200/Final2/FinalProject/FinalProject.srcs/sources_1/new/ClkDivider.v:23]
+INFO: [Synth 8-6157] synthesizing module 'clk_wiz_0' [E:/ELEC4200/Final2/FinalProject/FinalProject.runs/synth_1/.Xil/Vivado-11928-brn320-126/realtime/clk_wiz_0_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'clk_wiz_0' (1#1) [E:/ELEC4200/Final2/FinalProject/FinalProject.runs/synth_1/.Xil/Vivado-11928-brn320-126/realtime/clk_wiz_0_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'ClkDivider' (2#1) [E:/ELEC4200/Final2/FinalProject/FinalProject.srcs/sources_1/new/ClkDivider.v:23]
+INFO: [Synth 8-6157] synthesizing module 'Counters' [E:/ELEC4200/Final2/FinalProject/FinalProject.srcs/sources_1/new/Counters.v:23]
+INFO: [Synth 8-6157] synthesizing module 'Count_to_nine' [E:/ELEC4200/Final2/FinalProject/FinalProject.runs/synth_1/.Xil/Vivado-11928-brn320-126/realtime/Count_to_nine_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'Count_to_nine' (3#1) [E:/ELEC4200/Final2/FinalProject/FinalProject.runs/synth_1/.Xil/Vivado-11928-brn320-126/realtime/Count_to_nine_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'c_counter_binary_0' [E:/ELEC4200/Final2/FinalProject/FinalProject.runs/synth_1/.Xil/Vivado-11928-brn320-126/realtime/c_counter_binary_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'c_counter_binary_0' (4#1) [E:/ELEC4200/Final2/FinalProject/FinalProject.runs/synth_1/.Xil/Vivado-11928-brn320-126/realtime/c_counter_binary_0_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'TimerCounter' [E:/ELEC4200/Final2/FinalProject/FinalProject.runs/synth_1/.Xil/Vivado-11928-brn320-126/realtime/TimerCounter_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'TimerCounter' (5#1) [E:/ELEC4200/Final2/FinalProject/FinalProject.runs/synth_1/.Xil/Vivado-11928-brn320-126/realtime/TimerCounter_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'Counters' (6#1) [E:/ELEC4200/Final2/FinalProject/FinalProject.srcs/sources_1/new/Counters.v:23]
+INFO: [Synth 8-6157] synthesizing module 'GameFlow' [E:/ELEC4200/Final2/FinalProject/FinalProject.srcs/sources_1/new/GameFlow.v:23]
+	Parameter S_IDLE bound to: 7'b0000001 
+	Parameter S_WAIT bound to: 7'b0000010 
+	Parameter S_REACT bound to: 7'b0000100 
+	Parameter S_RESULT bound to: 7'b0001000 
+	Parameter S_END bound to: 7'b0010000 
+	Parameter S_CONTINUE bound to: 7'b0100000 
+INFO: [Synth 8-5534] Detected attribute (* DONT_TOUCH = "TRUE" *) [E:/ELEC4200/Final2/FinalProject/FinalProject.srcs/sources_1/new/GameFlow.v:41]
+INFO: [Synth 8-5534] Detected attribute (* KEEP = "TRUE" *) [E:/ELEC4200/Final2/FinalProject/FinalProject.srcs/sources_1/new/GameFlow.v:58]
+INFO: [Synth 8-5534] Detected attribute (* KEEP = "TRUE" *) [E:/ELEC4200/Final2/FinalProject/FinalProject.srcs/sources_1/new/GameFlow.v:60]
+INFO: [Synth 8-155] case statement is not full and has no default [E:/ELEC4200/Final2/FinalProject/FinalProject.srcs/sources_1/new/GameFlow.v:71]
+WARNING: [Synth 8-5788] Register resultCalculated_reg in module GameFlow is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [E:/ELEC4200/Final2/FinalProject/FinalProject.srcs/sources_1/new/GameFlow.v:204]
+INFO: [Synth 8-6155] done synthesizing module 'GameFlow' (7#1) [E:/ELEC4200/Final2/FinalProject/FinalProject.srcs/sources_1/new/GameFlow.v:23]
+INFO: [Synth 8-6157] synthesizing module 'Decoder' [E:/ELEC4200/Final2/FinalProject/FinalProject.srcs/sources_1/new/Decoder.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'Decoder' (8#1) [E:/ELEC4200/Final2/FinalProject/FinalProject.srcs/sources_1/new/Decoder.v:23]
+INFO: [Synth 8-226] default block is never used [E:/ELEC4200/Final2/FinalProject/FinalProject.srcs/sources_1/new/FinalLab.v:149]
+INFO: [Synth 8-6155] done synthesizing module 'FinalLab' (9#1) [E:/ELEC4200/Final2/FinalProject/FinalProject.srcs/sources_1/new/FinalLab.v:23]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:06 ; elapsed = 00:00:09 . Memory (MB): peak = 499.234 ; gain = 154.203
+---------------------------------------------------------------------------------
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:06 ; elapsed = 00:00:10 . Memory (MB): peak = 499.234 ; gain = 154.203
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:06 ; elapsed = 00:00:10 . Memory (MB): peak = 499.234 ; gain = 154.203
+---------------------------------------------------------------------------------
+INFO: [Device 21-403] Loading part xc7a100tcsg324-1
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [e:/ELEC4200/Final2/FinalProject/FinalProject.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0/clk_wiz_0_in_context.xdc] for cell 'getClock/clk_inst'
+Finished Parsing XDC File [e:/ELEC4200/Final2/FinalProject/FinalProject.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0/clk_wiz_0_in_context.xdc] for cell 'getClock/clk_inst'
+Parsing XDC File [e:/ELEC4200/Final2/FinalProject/FinalProject.srcs/sources_1/ip/Count_to_nine/Count_to_nine/Count_to_nine_in_context.xdc] for cell 'numStuff/freeCounter'
+Finished Parsing XDC File [e:/ELEC4200/Final2/FinalProject/FinalProject.srcs/sources_1/ip/Count_to_nine/Count_to_nine/Count_to_nine_in_context.xdc] for cell 'numStuff/freeCounter'
+Parsing XDC File [e:/ELEC4200/Final2/FinalProject/FinalProject.srcs/sources_1/ip/c_counter_binary_0/c_counter_binary_0/c_counter_binary_0_in_context.xdc] for cell 'numStuff/timer'
+Finished Parsing XDC File [e:/ELEC4200/Final2/FinalProject/FinalProject.srcs/sources_1/ip/c_counter_binary_0/c_counter_binary_0/c_counter_binary_0_in_context.xdc] for cell 'numStuff/timer'
+Parsing XDC File [e:/ELEC4200/Final2/FinalProject/FinalProject.srcs/sources_1/ip/c_counter_binary_0/c_counter_binary_0/c_counter_binary_0_in_context.xdc] for cell 'numStuff/Result'
+Finished Parsing XDC File [e:/ELEC4200/Final2/FinalProject/FinalProject.srcs/sources_1/ip/c_counter_binary_0/c_counter_binary_0/c_counter_binary_0_in_context.xdc] for cell 'numStuff/Result'
+Parsing XDC File [e:/ELEC4200/Final2/FinalProject/FinalProject.srcs/sources_1/ip/c_counter_binary_0/c_counter_binary_0/c_counter_binary_0_in_context.xdc] for cell 'numStuff/Over'
+Finished Parsing XDC File [e:/ELEC4200/Final2/FinalProject/FinalProject.srcs/sources_1/ip/c_counter_binary_0/c_counter_binary_0/c_counter_binary_0_in_context.xdc] for cell 'numStuff/Over'
+Parsing XDC File [e:/ELEC4200/Final2/FinalProject/FinalProject.srcs/sources_1/ip/TimerCounter/TimerCounter/TimerCounter_in_context.xdc] for cell 'numStuff/P1Counter1'
+Finished Parsing XDC File [e:/ELEC4200/Final2/FinalProject/FinalProject.srcs/sources_1/ip/TimerCounter/TimerCounter/TimerCounter_in_context.xdc] for cell 'numStuff/P1Counter1'
+Parsing XDC File [e:/ELEC4200/Final2/FinalProject/FinalProject.srcs/sources_1/ip/TimerCounter/TimerCounter/TimerCounter_in_context.xdc] for cell 'numStuff/P1Counter2'
+Finished Parsing XDC File [e:/ELEC4200/Final2/FinalProject/FinalProject.srcs/sources_1/ip/TimerCounter/TimerCounter/TimerCounter_in_context.xdc] for cell 'numStuff/P1Counter2'
+Parsing XDC File [e:/ELEC4200/Final2/FinalProject/FinalProject.srcs/sources_1/ip/TimerCounter/TimerCounter/TimerCounter_in_context.xdc] for cell 'numStuff/P1Counter3'
+Finished Parsing XDC File [e:/ELEC4200/Final2/FinalProject/FinalProject.srcs/sources_1/ip/TimerCounter/TimerCounter/TimerCounter_in_context.xdc] for cell 'numStuff/P1Counter3'
+Parsing XDC File [e:/ELEC4200/Final2/FinalProject/FinalProject.srcs/sources_1/ip/TimerCounter/TimerCounter/TimerCounter_in_context.xdc] for cell 'numStuff/P2Counter1'
+Finished Parsing XDC File [e:/ELEC4200/Final2/FinalProject/FinalProject.srcs/sources_1/ip/TimerCounter/TimerCounter/TimerCounter_in_context.xdc] for cell 'numStuff/P2Counter1'
+Parsing XDC File [e:/ELEC4200/Final2/FinalProject/FinalProject.srcs/sources_1/ip/TimerCounter/TimerCounter/TimerCounter_in_context.xdc] for cell 'numStuff/P2Counter2'
+Finished Parsing XDC File [e:/ELEC4200/Final2/FinalProject/FinalProject.srcs/sources_1/ip/TimerCounter/TimerCounter/TimerCounter_in_context.xdc] for cell 'numStuff/P2Counter2'
+Parsing XDC File [e:/ELEC4200/Final2/FinalProject/FinalProject.srcs/sources_1/ip/TimerCounter/TimerCounter/TimerCounter_in_context.xdc] for cell 'numStuff/P2Counter3'
+Finished Parsing XDC File [e:/ELEC4200/Final2/FinalProject/FinalProject.srcs/sources_1/ip/TimerCounter/TimerCounter/TimerCounter_in_context.xdc] for cell 'numStuff/P2Counter3'
+Parsing XDC File [E:/ELEC4200/Final2/FinalProject/FinalProject.srcs/constrs_1/new/Constr.xdc]
+Finished Parsing XDC File [E:/ELEC4200/Final2/FinalProject/FinalProject.srcs/constrs_1/new/Constr.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [E:/ELEC4200/Final2/FinalProject/FinalProject.srcs/constrs_1/new/Constr.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/FinalLab_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/FinalLab_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Completed Processing XDC Constraints
+
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.081 . Memory (MB): peak = 854.910 ; gain = 0.000
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:18 ; elapsed = 00:00:33 . Memory (MB): peak = 854.910 ; gain = 509.879
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a100tcsg324-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:18 ; elapsed = 00:00:33 . Memory (MB): peak = 854.910 ; gain = 509.879
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+Applied set_property IO_BUFFER_TYPE = NONE for clk100MHz. (constraint file  e:/ELEC4200/Final2/FinalProject/FinalProject.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0/clk_wiz_0_in_context.xdc, line 3).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for clk100MHz. (constraint file  e:/ELEC4200/Final2/FinalProject/FinalProject.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0/clk_wiz_0_in_context.xdc, line 4).
+Applied set_property DONT_TOUCH = true for getClock/clk_inst. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for numStuff/freeCounter. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for numStuff/Over. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for numStuff/Result. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for numStuff/timer. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for numStuff/P1Counter1. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for numStuff/P1Counter2. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for numStuff/P1Counter3. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for numStuff/P2Counter1. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for numStuff/P2Counter2. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for numStuff/P2Counter3. (constraint file  auto generated constraint, line ).
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:18 ; elapsed = 00:00:33 . Memory (MB): peak = 854.910 ; gain = 509.879
+---------------------------------------------------------------------------------
+INFO: [Synth 8-5546] ROM "msClk" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "refresh_clk" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'GameFlow'
+INFO: [Synth 8-5544] ROM "roundNumLocked" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
+INFO: [Synth 8-5546] ROM "playAgain" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "displayWinner" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "computeResult" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5544] ROM "next_state" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "next_state" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "next_state" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "next_state" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "next_state" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "next_state" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "roundNumLocked" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
+INFO: [Synth 8-5546] ROM "playAgain" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "displayWinner" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "computeResult" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5544] ROM "next_state" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "next_state" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "next_state" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "next_state" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "next_state" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "next_state" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "winner" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "winner" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-3898] No Re-encoding of one hot register 'state_reg' in module 'fsm2531F3836700'
+WARNING: [Synth 8-327] inferring latch for variable 'next_state_reg' [E:/ELEC4200/Final2/FinalProject/FinalProject.srcs/sources_1/new/GameFlow.v:75]
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:19 ; elapsed = 00:00:35 . Memory (MB): peak = 854.910 ; gain = 509.879
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     19 Bit       Adders := 1     
+	   2 Input     14 Bit       Adders := 1     
+	   2 Input      4 Bit       Adders := 3     
++---Registers : 
+	               19 Bit    Registers := 1     
+	               14 Bit    Registers := 1     
+	                8 Bit    Registers := 1     
+	                7 Bit    Registers := 1     
+	                4 Bit    Registers := 4     
+	                3 Bit    Registers := 2     
+	                2 Bit    Registers := 1     
+	                1 Bit    Registers := 14    
++---Muxes : 
+	   2 Input     19 Bit        Muxes := 1     
+	   2 Input     14 Bit        Muxes := 1     
+	   9 Input      8 Bit        Muxes := 2     
+	   2 Input      8 Bit        Muxes := 3     
+	   7 Input      8 Bit        Muxes := 1     
+	  10 Input      8 Bit        Muxes := 1     
+	  11 Input      8 Bit        Muxes := 1     
+	   2 Input      7 Bit        Muxes := 7     
+	  10 Input      7 Bit        Muxes := 1     
+	   7 Input      7 Bit        Muxes := 1     
+	   7 Input      6 Bit        Muxes := 1     
+	   2 Input      6 Bit        Muxes := 2     
+	   2 Input      5 Bit        Muxes := 1     
+	   2 Input      4 Bit        Muxes := 1     
+	   7 Input      4 Bit        Muxes := 1     
+	   2 Input      3 Bit        Muxes := 2     
+	   8 Input      3 Bit        Muxes := 1     
+	   7 Input      3 Bit        Muxes := 1     
+	  10 Input      3 Bit        Muxes := 1     
+	   2 Input      2 Bit        Muxes := 7     
+	   4 Input      2 Bit        Muxes := 1     
+	   2 Input      1 Bit        Muxes := 44    
+	   6 Input      1 Bit        Muxes := 1     
+	   5 Input      1 Bit        Muxes := 2     
+	   7 Input      1 Bit        Muxes := 10    
+	   3 Input      1 Bit        Muxes := 1     
+	   8 Input      1 Bit        Muxes := 2     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Hierarchical Component Statistics 
+---------------------------------------------------------------------------------
+Hierarchical RTL Component report 
+Module FinalLab 
+Detailed RTL Component Info : 
++---Registers : 
+	                8 Bit    Registers := 1     
+	                7 Bit    Registers := 1     
+	                3 Bit    Registers := 2     
++---Muxes : 
+	   9 Input      8 Bit        Muxes := 2     
+	   2 Input      8 Bit        Muxes := 3     
+	   7 Input      8 Bit        Muxes := 1     
+	  10 Input      8 Bit        Muxes := 1     
+	  11 Input      8 Bit        Muxes := 1     
+	   2 Input      7 Bit        Muxes := 7     
+	  10 Input      7 Bit        Muxes := 1     
+	   7 Input      7 Bit        Muxes := 1     
+	   7 Input      4 Bit        Muxes := 1     
+	   8 Input      3 Bit        Muxes := 1     
+	   7 Input      3 Bit        Muxes := 1     
+	  10 Input      3 Bit        Muxes := 1     
+	   2 Input      3 Bit        Muxes := 1     
+	   2 Input      1 Bit        Muxes := 2     
+	   3 Input      1 Bit        Muxes := 1     
+	   8 Input      1 Bit        Muxes := 2     
+Module ClkDivider 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     19 Bit       Adders := 1     
+	   2 Input     14 Bit       Adders := 1     
++---Registers : 
+	               19 Bit    Registers := 1     
+	               14 Bit    Registers := 1     
+	                1 Bit    Registers := 2     
++---Muxes : 
+	   2 Input     19 Bit        Muxes := 1     
+	   2 Input     14 Bit        Muxes := 1     
+	   2 Input      1 Bit        Muxes := 2     
+Module GameFlow 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input      4 Bit       Adders := 3     
++---Registers : 
+	                4 Bit    Registers := 4     
+	                2 Bit    Registers := 1     
+	                1 Bit    Registers := 12    
++---Muxes : 
+	   7 Input      6 Bit        Muxes := 1     
+	   2 Input      6 Bit        Muxes := 2     
+	   2 Input      5 Bit        Muxes := 1     
+	   2 Input      4 Bit        Muxes := 1     
+	   2 Input      3 Bit        Muxes := 1     
+	   2 Input      2 Bit        Muxes := 7     
+	   4 Input      2 Bit        Muxes := 1     
+	   2 Input      1 Bit        Muxes := 40    
+	   6 Input      1 Bit        Muxes := 1     
+	   5 Input      1 Bit        Muxes := 2     
+	   7 Input      1 Bit        Muxes := 10    
+---------------------------------------------------------------------------------
+Finished RTL Hierarchical Component Statistics
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 240 (col length:80)
+BRAMs: 270 (col length: RAMB18 80 RAMB36 40)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+Warning: Parallel synthesis criteria is not met 
+INFO: [Synth 8-5544] ROM "p_0_out" won't be mapped to Block RAM because address size (3) smaller than threshold (5)
+INFO: [Synth 8-5546] ROM "getClock/msClk" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "getClock/refresh_clk" won't be mapped to RAM because it is too sparse
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:20 ; elapsed = 00:00:39 . Memory (MB): peak = 854.910 ; gain = 509.879
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+INFO: [Synth 8-5578] Moved timing constraint from pin 'getClock/clk_inst/clk_out1' to pin 'getClock/clk_inst/bbstub_clk_out1/O'
+INFO: [Synth 8-5819] Moved 1 constraints on hierarchical pins to their respective driving/loading pins
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:28 ; elapsed = 00:00:47 . Memory (MB): peak = 854.910 ; gain = 509.879
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:28 ; elapsed = 00:00:47 . Memory (MB): peak = 859.719 ; gain = 514.688
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:28 ; elapsed = 00:00:48 . Memory (MB): peak = 864.520 ; gain = 519.488
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:29 ; elapsed = 00:00:48 . Memory (MB): peak = 864.520 ; gain = 519.488
+---------------------------------------------------------------------------------
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:29 ; elapsed = 00:00:48 . Memory (MB): peak = 864.520 ; gain = 519.488
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:29 ; elapsed = 00:00:48 . Memory (MB): peak = 864.520 ; gain = 519.488
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:29 ; elapsed = 00:00:48 . Memory (MB): peak = 864.520 ; gain = 519.488
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:29 ; elapsed = 00:00:48 . Memory (MB): peak = 864.520 ; gain = 519.488
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:29 ; elapsed = 00:00:48 . Memory (MB): peak = 864.520 ; gain = 519.488
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++------+-------------------+----------+
+|      |BlackBox name      |Instances |
++------+-------------------+----------+
+|1     |clk_wiz_0          |         1|
+|2     |Count_to_nine      |         1|
+|3     |c_counter_binary_0 |         3|
+|4     |TimerCounter       |         6|
++------+-------------------+----------+
+
+Report Cell Usage: 
++------+----------------------+------+
+|      |Cell                  |Count |
++------+----------------------+------+
+|1     |Count_to_nine         |     1|
+|2     |TimerCounter          |     1|
+|3     |TimerCounter__1       |     1|
+|4     |TimerCounter__2       |     1|
+|5     |TimerCounter__3       |     1|
+|6     |TimerCounter__4       |     1|
+|7     |TimerCounter__5       |     1|
+|8     |c_counter_binary_0    |     1|
+|9     |c_counter_binary_0__1 |     1|
+|10    |c_counter_binary_0__2 |     1|
+|11    |clk_wiz_0             |     1|
+|12    |BUFG                  |     1|
+|13    |CARRY4                |     9|
+|14    |LUT1                  |     6|
+|15    |LUT2                  |    46|
+|16    |LUT3                  |    16|
+|17    |LUT4                  |    20|
+|18    |LUT5                  |    57|
+|19    |LUT6                  |    70|
+|20    |MUXF7                 |    21|
+|21    |FDCE                  |    68|
+|22    |FDPE                  |     2|
+|23    |FDRE                  |    15|
+|24    |FDSE                  |     7|
+|25    |LD                    |     6|
+|26    |IBUF                  |     8|
+|27    |OBUF                  |    28|
++------+----------------------+------+
+
+Report Instance Areas: 
++------+-----------+-----------+------+
+|      |Instance   |Module     |Cells |
++------+-----------+-----------+------+
+|1     |top        |           |   456|
+|2     |  FSM      |GameFlow   |   145|
+|3     |  getClock |ClkDivider |    89|
+|4     |  numStuff |Counters   |   160|
++------+-----------+-----------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:29 ; elapsed = 00:00:48 . Memory (MB): peak = 864.520 ; gain = 519.488
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 1 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:17 ; elapsed = 00:00:33 . Memory (MB): peak = 864.520 ; gain = 163.812
+Synthesis Optimization Complete : Time (s): cpu = 00:00:29 ; elapsed = 00:00:48 . Memory (MB): peak = 864.520 ; gain = 519.488
+INFO: [Project 1-571] Translating synthesized netlist
+INFO: [Netlist 29-17] Analyzing 44 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 6 instances were transformed.
+  LD => LDCE: 6 instances
+
+INFO: [Common 17-83] Releasing license: Synthesis
+68 Infos, 2 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:31 ; elapsed = 00:00:52 . Memory (MB): peak = 864.520 ; gain = 530.988
+INFO: [Common 17-1381] The checkpoint 'E:/ELEC4200/Final2/FinalProject/FinalProject.runs/synth_1/FinalLab.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_utilization -file FinalLab_utilization_synth.rpt -pb FinalLab_utilization_synth.pb
+report_utilization: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.057 . Memory (MB): peak = 864.520 ; gain = 0.000
+INFO: [Common 17-206] Exiting Vivado at Thu Apr 24 10:48:18 2025...

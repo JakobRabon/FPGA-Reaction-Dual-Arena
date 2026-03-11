@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2018.1 (64-bit)
+# SW Build 2188600 on Wed Apr  4 18:40:38 MDT 2018
+# IP Build 2185939 on Wed Apr  4 20:55:05 MDT 2018
+# Start of session at: Tue Apr 22 10:25:53 2025
+# Process ID: 9636
+# Current directory: E:/ELEC4200/Final2/FinalProject/FinalProject.runs/Count_to_nine_synth_1
+# Command line: vivado.exe -log Count_to_nine.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source Count_to_nine.tcl
+# Log file: E:/ELEC4200/Final2/FinalProject/FinalProject.runs/Count_to_nine_synth_1/Count_to_nine.vds
+# Journal file: E:/ELEC4200/Final2/FinalProject/FinalProject.runs/Count_to_nine_synth_1\vivado.jou
+#-----------------------------------------------------------
+source Count_to_nine.tcl -notrace
